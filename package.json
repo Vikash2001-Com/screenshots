@@ -1,0 +1,50 @@
+{
+  "name": "screenshots",
+  "version": "2.0.0",
+  "description": "Automated screenshot capture and comparison tool",
+  "main": "screenshots.js",
+  "scripts": {
+    "start": "node screenshots.js --browser=chromium --device=desktop",
+    "capture": "node screenshots.js",
+    "capture:ci": "node screenshots.js --browser=chromium --device=desktop",
+    "capture:dry": "node screenshots.js --browser=chromium --device=desktop --dry-run",
+    "compare": "node image-comparer.js",
+    "test": "node image-comparer.js"
+  },
+  "keywords": [
+    "visual-regression",
+    "testing",
+    "screenshots",
+    "pixel-comparison"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {
+    "async-mutex": "^0.5.0",
+    "axios": "^1.13.2",
+    "canvas": "^3.2.0",
+    "cheerio": "^1.1.2",
+    "chromedriver": "^140.0.3",
+    "edgedriver": "^6.1.2",
+    "fs-extra": "^10.1.0",
+    "geckodriver": "^6.0.1",
+    "handlebars": "^4.7.7",
+    "jimp": "^1.6.0",
+    "minimist": "^1.2.8",
+    "open": "^10.2.0",
+    "p-limit": "^7.1.1",
+    "pixelmatch": "^5.3.0",
+    "pngjs": "^6.0.0",
+    "puppeteer-core": "^24.22.0",
+    "selenium-webdriver": "^4.35.0",
+    "sharp": "^0.34.4",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "playwright": "^1.55.1"
+  }
+}
